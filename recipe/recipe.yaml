@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-snowflake
-  version: "6.21.0"
+  version: "6.22.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_snowflake-${{ version }}.tar.gz
-  sha256: ff0fc18d12d899d3f6a122080532342a90967fd5ca1f412836345aaf9d984b96
+  sha256: 6e7dd3896bb208ba1723bbf18f3785e703595158022660394820a478ffc88cab
 
 build:
   noarch: python
