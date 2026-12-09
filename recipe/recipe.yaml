@@ -32,9 +32,12 @@ requirements:
     # tightest of upstream's floors (python >=3.14)
     - pyarrow >=22.0.0
     - pyopenssl >=22.1.0
-    - snowflake-connector-python >=3.17.0
-    - snowflake-sqlalchemy >=1.7.0
-    - sqlalchemy >=1.4.54,<2.1
+    # tightest of upstream's floors (python >=3.14)
+    - snowflake-connector-python >=5.1.0
+    # tightest of upstream's floors (python >=3.14)
+    - snowflake-sqlalchemy >=2.1.0
+    # tightest of upstream's floors (python >=3.14) and ceilings (python <3.14)
+    - sqlalchemy >=2.0.44,<2.1
     # tightest of upstream's floors (python >=3.12,<3.14)
     - snowflake-snowpark-python >=1.27.0,<9999
     - setuptools >=80.0.0,<9999
