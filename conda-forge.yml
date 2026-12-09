@@ -10,3 +10,8 @@ github:
 conda_build_tool: rattler-build
 
 conda_install_tool: pixi
+linter:
+  skip:
+    # the run requirements select on python_min to build one noarch variant
+    # per python range; see recipe/conda_build_config.yaml
+    - lint_noarch_selectors
